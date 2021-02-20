@@ -6,29 +6,29 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 ### Questions
 * Will the user enter a username or an email address to login?
-  * User will login via email and password
+  * User will login via username or email, and password
 * What routes should we use for login?
-  * User will login via `/` homepage or the `/users` route
+  * User will login via `/` homepage or the `/users` route-----------------------------------------------------------
 * Where should the user be redirected after login?
   * User will be redirected to the ‘/’ homepage
 * Will we allow OAuth authentication via a third party?
-  * Not yet -- maybe in a future story
+  * Not yet -- maybe in a future story.
 * What happens if the user doesn't exist yet?
-  * Users will not have access to select features but will still be able to view the site.
+  * Users will be redirected to the login/sign-up page to create an account and interact with the site.
 * What happens if the user enters the wrong password?
   * Display the message Invalid Login.
 * Should this story include allowing a user to reset their password?
-  * Not yet -- maybe in a future story
+  * Not yet -- maybe in a future story.
 * Should logging in use session-based or use token-based authentication?
-  * We will use session based auth for now
+  * We will use token based authentication.
 
 ### Acceptance Criteria
 * When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
-  * Then at the top of the form, I will see a red message Invalid Login, please try again.
+  * Then at the top of the form, I will see a message indicating an invalid Login.
 * When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
-  * Then at the top of the form, I will see a red message Invalid Login, please try again.
+  * Then at the top of the form, I will see a message indicating an invalid email.
 * When I try to fill out the form with a valid email and password and press Enter or press the "Login" button
-  * Then I will be directed to my profile page
+  * Then I will be directed to the home '/' page.
 
 ## Logout
 
@@ -37,10 +37,8 @@ As an authorized user, I want to be able to log out of the website by clicking a
 ### Questions
 * Where will the user who logs out be redirected?
   * A logged out user will be redirected to `/` homepage.
-* When will the user be able to access website features?
-  * As soon as the user either logs in or registers.
 * How will the user know they are logged out after clicking the logout button?
-  * The homepage will display a login button and contribution features will be disabled. 
+  * The user will be redirected to the login/signup page
 
 ### Acceptance Criteria
 
