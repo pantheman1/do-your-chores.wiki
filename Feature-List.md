@@ -12,13 +12,13 @@
   - CRUD Chores
 * Demo users can access the site as a fully registered user
 
-## Drudges
-* Drudges are equivalent to Users in Asana
-* Registered Drudges can do all CRUD actions on ***Squads which they have created***, Zones, and Chores
+## Workers
+* Workers are equivalent to Users in Asana
+* Registered Workers can do all CRUD actions on ***Squads which they have created***, Zones, and Chores
 
 ## Squads
-* Squads are groups of Drudges (teams in Asana)
-* Squads can be created by registered users and Drudges can be added to Squads on the Drudge CRUD page
+* Squads are groups of Workers (teams in Asana)
+* Squads can be created by registered users and Workers can be added to Squads on the Workers CRUD page
 
 ## Zones
 * Zones are similar to projects in Asana and can be manipulated by registered users. 
@@ -30,7 +30,7 @@
 
 ## Chores
 * Chores are equivalent to tasks in Asana and can be manipulated by registered users.
-* A Chore will be created inside of a Zone. The only required field is the name of the Chore. Once created, a Drudge has the option to edit these fields:
+* A Chore will be created inside of a Zone. The only required field is the name of the Chore. Once created, a Worker has the option to edit these fields:
   - due date
   - description
   - estimated completion time
@@ -44,5 +44,5 @@
 
 ## Bonus Features/Stretch Goals
 * Allow Squads to have multiple Zones
-* Only the Drudge who has created the Squad, can edit that Squad????
+* Only the Worker who has created the Squad, can edit that Squad????
 * Implement modals for profile
