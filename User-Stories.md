@@ -82,56 +82,33 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 
 ## Demo User
 
-As a first-time user who just wants to demo Passports, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Passports without having to go through the trouble of creating a new account.
+As a first-time user, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access the site without having to go through the trouble of creating a new account.
 
 ### Questions
-* What will the home page of the Demo User include?
-  * The home page for the Demo User will include a sign up form in the top of the body.
-  * It will also display a generic layout
-* What will a generic layout render as far as content?
-  * This will include a stack of images of possible Stamps to add.
+* What will the Demo User be able to access?
+  * The home page for the Demo User will include a sign up form in the top of the body.--------------------------------------------
+  * The demo user will have full access to all site functionality.
 ### Acceptance Criteria
 * Given that I am a Demo user who has yet to sign up and
-  * When I’m on the `/demo` Home route
+  * When I’m on the `/demo` Home route-----------------------------------------------------------
   * Then there will be a home page similar to that of a logged in user.
-* When the Demo user tries to create a stamp
-  * Then stamps will be added to database
+* When the Demo user tries to interact with the site
+  * Then the site will function as it would with a fully registered user.
 
+## Workers
 
-## Navigation Bar
-
-As a user regardless of registered status, I want to be able to access the Nav Bar so I can route to different pages on the website. 
-
-### Questions
-* Will the registered user navbar be consistent across all pages?
-  * Yes, all pages will have the same navbar for registered users with a sign out button
-* Will the unregistered user navbar be consistent across all pages?
-  * Yes, all pages will have the same navbar for unregistered users without the sign out button
-* What will be displayed on nav bar for registered users?
-    * A button to take the user to the home page (logo)
-    * A button to take a registered user to their profile page
-    * A button to take a registered user to create a stamp form
-    * A button to logout a registered user 
-
-### Acceptance Criteria
-* Given that I am a registered user and
-  * When I am on any page,
-  * Then I can access the same navbar features as when I am on the `/` route homepage
-* Given that I am an unregistered user and
-  * When I am on any page,
-  * Then I can access the same unregistered user navbar features as when I am on the `/` route homepage
-
-## See all Stamps on the Profile page
-
-As a logged-in user I want to see my Stamps and other’s Stamps so I can make reviews of the places I’ve been. 
+As a logged-in Worker I want to see my Squad, my Zones, and my Chores. 
 
 ### Questions
-* Will the Stamps be listed on the profile page?
-  * Yes, Stamps will be displayed on the profile page in list order.
-* What does the Stamp display?
-  * The Stamp displays the location logo, name, and date.
-* Will the user be able to view more than one Stamp at a time?
-  * Yes, all Stamps on passports will be shown at the same time.
+* Where will the Worker view their Squad?
+  * The Worker's Squad will be accessible on the Worker's profile page.
+* What does the Squad display?
+  * The Squad displays the
+    * Name of the Squad
+    * Zone which is associated with the Squad
+    * Description of the Squad 
+* Will the Worker be able to be a part of more than one Squad?
+  * A Worker can only belong to one Squad at this time.
 * Where should the user be redirected after clicking on a Stamp?
   * The user will be redirected to `/users/passports/:StampId`.
 * What routes should we use for displaying Stamps?
