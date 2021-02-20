@@ -27,7 +27,7 @@
   - location (Ex: kitchen, upstairs, bathrooms)
 * Chores can be added to Zones after a Zone is created
 
-## 5. Chore Status ---do I use this as my Completed status???
+## 5. Chore Status ---do I need this???
 * Workers can mark Chores as 'Completed'
 * Workers can mark Chores as 'Not Started'
 * Workers can mark Chores as 'In-progress'
