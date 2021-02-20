@@ -45,3 +45,7 @@
 * Technologies used
 * Link to live site
 * Link to Wiki docs
+
+## Bonus Features/Stretch Goals
+* Allow Squads to have multiple Zones
+* Only the User who has created the Squad, can edit that Squad????
