@@ -139,7 +139,14 @@ As a logged in user I want to be able to create new Squads, Zones, and Chores so
 
 ### Questions
 
-* How will I navigate to the `Create Stamps` form?
+user specific - 
+zone with a url of /squad_id
+chore url of /squad_id/zone_id/chore_id
+
+* How will I create a new Squad?
+  * Navigate to `/create/squads/:userId`
+  * Navigate to `/create/zones` --- `/squadId/zone` to view zone associated with squad
+  * Navigate to `/zoneId/chores/choreId`
   * The form will be located in the `/create/Stamps/:id(\\d+)` page
   * Registered users will be able to click a “Create Stamp” button on the nav bar of any page which will redirect them to `/create-Stamps/:id(\\d+)` page
   * When unregistered users click on the Create Stamp button, they will be redirected to the home page and alerted to sign in?
