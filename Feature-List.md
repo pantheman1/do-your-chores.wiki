@@ -45,3 +45,4 @@
 ## Bonus Features/Stretch Goals
 * Allow Squads to have multiple Zones
 * Only the User who has created the Squad, can edit that Squad????
+* Implement modals for profile
