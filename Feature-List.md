@@ -44,5 +44,7 @@
 
 ## Bonus Features/Stretch Goals
 * Allow Squads to have multiple Zones
-* Only the Worker who has created the Squad, can edit that Squad????
-* Implement modals for profile
+* Only the Worker who has created the Squad, can edit that Squad
+* Implement modals for certain screens
+* Implement a calendar feature to view chores
+* Implement a recurring tasks feature
