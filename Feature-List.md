@@ -24,13 +24,9 @@
 * Zones are similar to projects in Asana and can be manipulated by registered users. 
 * Zone creation will include a form to enter details about the zone:
   - name
+  - team assigned
   - location (Ex: kitchen, upstairs, bathrooms)
 * Chores can be added to Zones after a Zone is created
-
-## 5. Chore Status ---do I need this???
-* Workers can mark Chores as 'Completed'
-* Workers can mark Chores as 'Not Started'
-* Workers can mark Chores as 'In-progress'
 
 ## Chores
 * Chores are equivalent to tasks in Asana and can be manipulated by registered users.
