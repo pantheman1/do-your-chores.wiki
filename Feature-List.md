@@ -1,18 +1,7 @@
-## MVP Features:
-* Creating, editing, deleting zones (projects)
-* Creating, editing, deleting chores (tasks)
-* Creating, editing, deleting squads (teams)
-* Comments / Reviews
-* Search function
-
-## Bonus Features:
-* Calendar view
-* Comments on tasks
-
 # Features
 
 ## Hosting on Heroku
-* Hosted on a live link that never sleeps
+* Hosted on a live server
 
 ## Login, Sign Up, Logout, and guest/Demo Login
 * Users can login, sign up, and logout
@@ -23,25 +12,32 @@
   - CRUD Chores
 * Demo users can access the site as a fully registered user
 
+## Workers
+* Workers are equivalent to Users in Asana
+* Registered Workers can do all CRUD actions on ***Squads which they have created***, Zones, and Chores
+
 ## Squads
-* Squads are groups of users
-* Squads can be created and workers can be added on the Worker CRUD page 
+* Squads are groups of users (teams in Asana)
+* Squads can be created by registered users and workers can be added to Squads on the Worker CRUD page
 
 ## Zones
-* Zones are similar to projects in Asana. 
+* Zones are similar to projects in Asana and can be manipulated by registered users. 
 * Zone creation will include a form to enter details about the zone:
- - name
- - location (this is where the chores will be focused. Ex: kitchen, upstairs, bathrooms)
+  - name
+  - location (Ex: kitchen, upstairs, bathrooms)
+* Chores can be added to Zones after a Zone is created
 
 ## 5. Chore Status ---do I use this as my Completed status???
 * Workers can mark Chores as 'Completed'
 * Workers can mark Chores as 'Not Started'
 * Workers can mark Chores as 'In-progress'
 
-## Passport
-* Stamps are located and accessed on the user's profile page.
-* Sort by visit status
-* A user will have three passports based on each visit status (visited, want to visit, local/nearby)
+## Chores
+* Chores are equivalent to tasks in Asana and can be manipulated by registered users.
+* A Chore will be created inside of a Zone. The only required field is the name of the Chore. Once created, the Worker has the option to edit these fields:
+  - due date
+  - description
+  - estimated time
 
 ## Production README
 * Brief explanation of what the app is and does
@@ -49,6 +45,3 @@
 * Technologies used
 * Link to live site
 * Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
