@@ -18,9 +18,9 @@
 * Users can login, sign up, and logout
 * Users can't use certain features without logging in
 * User Features - 
- - CRUD Squads
- - CRUD Zones
- - CRUD Chores
+  - CRUD Squads
+  - CRUD Zones
+  - CRUD Chores
 * Demo users can access the site as a fully registered user
 
 ## Squads
