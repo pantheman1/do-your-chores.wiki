@@ -107,28 +107,35 @@ As a logged-in Worker I want to see my Squad, my Zones, and my Chores.
     * Name of the Squad
     * Zone which is associated with the Squad
     * Description of the Squad 
-* Will the Worker be able to be a part of more than one Squad?
-  * A Worker can only belong to one Squad at this time.
-* Where should the user be redirected after clicking on a Stamp?
-  * The user will be redirected to `/users/passports/:StampId`.
-* What routes should we use for displaying Stamps?
-  * The route `/users/passports` will display all the user’s Stamps. 
-* Will a user be able to click on a Stamp if they aren’t registered?
-  * Yes, Stamps will be viewable when unregistered.
+* Where will the Worker view their Zones?
+  * The Worker's Zone will be accessible on the Worker's profile page.-------------------------------
+* What does the Zone display?
+  * The Zone displays the
+    * Name of the Zone
+    * A list of Chores which are associated with the Zone
+    * Description of the Zone
+* Where will the Worker view their Chores?
+  * The Worker's list of Chores will be accessible on the Zone page.
+* What does a Chore display?
+  * A Chore has a simple view and a detailed view. 
+    * The simple view displays the:
+      * Name of the Chore
+  * The detailed view displays the:
+    * Name of the Chore
+    * Zone with which the Chore is associated
+    * Description of the Chore
+    * Estimated time to complete
+    * Due date
+    * A button which will toggle the Chore as 'Complete' or 'Incomplete' 
 
 ### Acceptance Criteria
 * Given that I’m a logged-in user and
-  * When I’m on the `/users/passports` route
-  * Then there will be a full display of Stamps. 
-* When I try to click on a Stamp as an unregistered user
-  * Then the route will redirect to the stamp page
-* When I try to scroll through the Stamps 
-  * Then it will keep populating more Stamps until there is none left
+  * When I’m on the `/users/profile` route -------------------------------------------------
+  * Then I can click on my Zones to view my Chores for that Zone.
 
+## Creating Squads, Zones, and Chores
 
-## Create a Stamp
-
-As a logged in user I want to be able to create new Stamps so that I can log and share my travel experiences.
+As a logged in user I want to be able to create new Squads, Zones, and Chores so that I can collaborate on, organize, and keep track of any outstanding Chores that need to be done.
 
 ### Questions
 
