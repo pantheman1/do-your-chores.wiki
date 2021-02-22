@@ -56,7 +56,7 @@
 
 ### Model Associations:
 * Sequelize `hasMany` `Chores` association.
-* Sequelize `belongsTo` `Squad` association.  
+* Sequelize `hasOne` `Squad` association.  
 
 ***
 
@@ -73,6 +73,7 @@
 
 ### Model Associations:
 * Sequelize `hasMany` `Users` association.
+* Sequelize `belongsTo` `Zones` association.
 
 ***
 
