@@ -1,3 +1,4 @@
+# ![](https://postimg.cc/HJssxNz2)
 Welcome to the solo-clone-project-etsy wiki!
 
 ## [Feature List](./Feature-List)
