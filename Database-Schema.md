@@ -65,7 +65,7 @@
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
-| name | string | Not Null, Unique |
+| name | string | Not Null, Unique, 100 chars or less |
 | zone_id | integer | Foreign Key, Not Null |
 | description | text |
 | createdAt | datetime | Not Null |
