@@ -1,4 +1,4 @@
-# ![](https://postimg.cc/HJssxNz2)
+# ![](https://i.postimg.cc/0N76tRJL/Do-Your-Chores-Schema.jpg)
 Welcome to the solo-clone-project-etsy wiki!
 
 ## [Feature List](./Feature-List)
