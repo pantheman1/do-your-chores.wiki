@@ -1,4 +1,4 @@
-## Workers
+## Users
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
@@ -33,14 +33,14 @@
 | estimated_time | float |
 | isComplete | boolean | default: false |
 | zone_id | integer | Foreign Key, Not Null |
-| worker_id | integer | Foreign Key, Not Null |
+| user_id | integer | Foreign Key, Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
 * `zone_id` references `Zone` table
-* `worker_id` references `Workers` table
-* Sequelize `belongsTo` `Workers` association.
+* `user_id` references `Users` table
+* Sequelize `belongsTo` `Users` association.
 * Sequelize `belongsTo` `Zone` association.  
 
 ***
@@ -73,7 +73,7 @@
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* Sequelize `hasMany` `Workers` association.
+* Sequelize `hasMany` `Users` association.
 
 ***
 
