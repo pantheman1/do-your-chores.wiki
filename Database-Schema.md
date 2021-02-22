@@ -3,6 +3,7 @@
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
+| name | string | 20 chars or less |
 | username | string | Not Null, Unique, 20 chars or less |
 | email | string | Unique, 100 chars or less |
 | role | string | 30 chars or less |
