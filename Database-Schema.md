@@ -50,8 +50,7 @@
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
-| name | string | Not Null, 30 chars or less |
-| location | string | Not Null |
+| location | string | Not Null, 100 chars or less |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
