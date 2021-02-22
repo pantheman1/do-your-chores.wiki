@@ -17,8 +17,11 @@
 
 ### Model Associations:
 --------------------------------------------------------
+* `squad_id` references the `Squad` table
 * A Worker can have many Chores
-* A Worker can only have 1 Squad
+* A Worker can only have one Squad
+* Sequelize `hasMany` `Chores` association.
+* Sequelize `belongsTo` `Squad` association.  
 
 ***
 
@@ -27,72 +30,53 @@
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
-| name | varchar | not null, 30 chars or less |
-| user_id | integer | Foreign Key, Not Null |
-| passport_status | string | Not Null |
+| name | string | not null, 255 chars or less |
+| due_date | date |
+| description | text |
+| estimated_time | float |
+| isComplete | boolean |
+| zone_id | integer | Foreign Key, Not Null |
+| worker_id | integer | Foreign Key, Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* `user_id` references `Users` table.
-* Sequelize `hasMany` Stamps association
-* Sequelize `belongsTo` Users association
+* `zone_id` references `Zone` table
+* `worker_id` references `Workers` table
+* Sequelize `belongsTo` `Workers` association.
+* Sequelize `belongsTo` `Zone` association.  
 
 ***
 
-## Stamps
+## Zone
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
-| passport_id | integer | Foreign Key, Not Null |
-| countries_id | integer | Foreign Key, Not Null |
-| tags_id | integer | Foreign Key, Not Null |
-| name | varchar | Not Null, 30 chars or less |
-| detailed_location | string | Not Null |
-| dates | datetime | Not Null |
-| price | string | Not Null |
-| review | text | Not Null |
-| rating | integer | Not Null |
+| name | string | Not Null, 30 chars or less |
+| location | string | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* `passport_id` references `Passports` table.
-* `countries_id` references `Countries` table.
-* `tags_id` references `Stamps_Tags` table.
-* Sequelize `belongsTo` `Passports` association.
-* Sequelize `belongsTo` `Countries` association. 
-* Sequelize `belongsTo` `Stamps_Tags` association.  
+* Sequelize `hasMany` `Chores` association.
+* Sequelize `belongsTo` `Squad` association.  
 
 ***
 
-## Countries
+## Squad
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
 | name | string | Not Null, Unique |
+| zone_id | integer | Foreign Key, Not Null |
+| description | text |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* Sequelize `hasMany` `Stamps` association.
-
-***
-
-## Stamp Tags
-
-| Attribute Name | Attribute Type | Constraints
-|---|---|---|
-| id | integer | Primary Key, Not Null |
-| name | varchar | Not Null |
-| createdAt | datetime | Not Null |
-| updatedAt | datetime | Not Null |
-
-### Model Associations:
-* Sequelize `hasMany` `Stamps` association.
-
+* Sequelize `hasMany` `Workers` association.
 
 ***
 
