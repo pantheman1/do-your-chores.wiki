@@ -30,7 +30,7 @@
 | name | string | not null, 255 chars or less |
 | due_date | date |
 | description | text |
-| estimated_time | float |
+| estimated_time | integer |
 | isComplete | boolean | default: false |
 | zone_id | integer | Foreign Key, Not Null |
 | user_id | integer | Foreign Key, Not Null |
