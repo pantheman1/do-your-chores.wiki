@@ -93,4 +93,4 @@
 ***
 
 ## Diagram Visual
-![](https://i.postimg.cc/g07FFmQ7/Passport-Schema.png)
+![](https://i.postimg.cc/0N76tRJL/Do-Your-Chores-Schema.jpg)
