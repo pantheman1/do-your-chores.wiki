@@ -1,24 +1,30 @@
 # Database Schema
 
-## Users
+## Workers
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
-| user_name | varchar | Not Null, Unique, 20 chars or less |
-| display_name | varchar | Not Null, 30 chars or less |
-| email | varchar | Not Null, Unique, 50 chars or less |
+| first_name | string | Not Null, 20 chars or less |
+| last_name | string | Not Null, 20 chars or less |
+| role | string | 30 chars or less |
+| about_me | text |
+| photo_url | string |
+| username | string | Not Null, Unique, 20 chars or less |
+| email | string | Unique, 100 chars or less |
 | hashed_password | string.binary | Not Null |
+| squad_id | integer | Foreign Key, Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* Unique index on `[user_name, display_name, email]`
-* Sequelize `hasMany` `Passport` association.
+--------------------------------------------------------
+* A Worker can have many Chores
+* A Worker can only have 1 Squad
 
 ***
 
-## Passports
+## Chores
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
