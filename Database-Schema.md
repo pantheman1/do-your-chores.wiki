@@ -1,5 +1,3 @@
-# Database Schema
-
 ## Workers
 
 | Attribute Name | Attribute Type | Constraints
