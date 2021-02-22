@@ -1,4 +1,4 @@
-# ![](https://i.postimg.cc/5yXxjTLP/square-bucket-sponge.jpg)
+# ![](https://i.postimg.cc/Mp59y3GJ/logo-madeline.png)
 Welcome to the solo-clone-project-etsy wiki!
 
 ## [Feature List](./Feature-List)
