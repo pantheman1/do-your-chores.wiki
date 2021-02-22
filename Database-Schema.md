@@ -18,8 +18,6 @@
 ### Model Associations:
 --------------------------------------------------------
 * `squad_id` references the `Squad` table
-* A Worker can have many Chores
-* A Worker can only have one Squad
 * Sequelize `hasMany` `Chores` association.
 * Sequelize `belongsTo` `Squad` association.  
 
