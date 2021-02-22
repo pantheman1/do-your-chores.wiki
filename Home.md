@@ -1,4 +1,4 @@
-# ![](https://i.postimg.cc/0N76tRJL/Do-Your-Chores-Schema.jpg)
+# ![](https://i.postimg.cc/MGDvV0BB/bucket-sponge-madeline.png)
 Welcome to the solo-clone-project-etsy wiki!
 
 ## [Feature List](./Feature-List)
