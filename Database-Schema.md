@@ -32,7 +32,7 @@
 | due_date | date |
 | description | text |
 | estimated_time | float |
-| isComplete | boolean |
+| isComplete | boolean | default: false |
 | zone_id | integer | Foreign Key, Not Null |
 | worker_id | integer | Foreign Key, Not Null |
 | createdAt | datetime | Not Null |
