@@ -8,7 +8,7 @@
 | email | string | Unique, 100 chars or less |
 | role | string | 30 chars or less |
 | about_me | text |
-| photo_url | string |
+| favorite_thing_to_clean | string 50 chars or less |
 | hashed_password | string.binary | Not Null |
 | squad_id | integer | Foreign Key, Not Null |
 | createdAt | datetime | Not Null |
@@ -56,7 +56,7 @@
 
 ### Model Associations:
 * Sequelize `hasMany` `Chores` association.
-* Sequelize `hasOne` `Squad` association.  
+* Sequelize `belongsTo` `Squad` association.  
 
 ***
 
@@ -73,7 +73,7 @@
 
 ### Model Associations:
 * Sequelize `hasMany` `Users` association.
-* Sequelize `belongsTo` `Zones` association.
+* Sequelize `hasMany` `Zones` association.
 
 ***
 
