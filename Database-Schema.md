@@ -78,4 +78,4 @@
 ***
 
 ## Diagram Visual
-![](https://i.postimg.cc/j55yxVkj/Do-Your-Chores-Schema.jpg)
+![](https://i.postimg.cc/63pj1DN6/database-schema.jpg)
