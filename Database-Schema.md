@@ -51,6 +51,7 @@
 |---|---|---|
 | id | integer | Primary Key, Not Null |
 | location | string | Not Null, 100 chars or less |
+| squad_id | integer | Foreign Key, Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
@@ -66,7 +67,6 @@
 |---|---|---|
 | id | integer | Primary Key, Not Null |
 | name | string | Not Null, 100 chars or less |
-| zone_id | integer | Foreign Key, Not Null |
 | description | text |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
