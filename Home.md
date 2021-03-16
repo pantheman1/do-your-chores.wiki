@@ -1,5 +1,4 @@
 # ![](https://i.postimg.cc/Mp59y3GJ/logo-madeline.png)
-Welcome to the solo-clone-project-etsy wiki!
 
 ## [Feature List](./Feature-List)
 Check out the list of features for my app!
