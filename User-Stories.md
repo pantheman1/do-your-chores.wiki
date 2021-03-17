@@ -1,4 +1,4 @@
-# User Story and Acceptance Criteria
+# User Stories and Acceptance Criteria
 
 ## Login
 
